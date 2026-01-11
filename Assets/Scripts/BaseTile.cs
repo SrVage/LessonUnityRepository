@@ -15,7 +15,7 @@ namespace DefaultNamespace
 
 		protected virtual void DoSomething(Collider2D other)
 		{
-			Debug.Log("Base tile");
+			Debug.LogWarning("Base tile");
 		}
 	}
 }
